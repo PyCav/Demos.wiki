@@ -1,0 +1,30 @@
+A quick review of the current computational curriculum for a typical Cambridge Physics undergraduate.
+
+=== First year ===
+* NST IA Mathematics A/B: Scientific Computing in MATLAB
+
+=== Second year ===
+
+* Physics A: Experimental methods course. A few examples sheet questions involving plotting and data analysis.
+* Physics B: Introduction to Computational Physics. C++. Opened with two lectures and subsequent practical classes in MCS.
+
+=== Third year ===
+* Compulsory Scientific/Physical Computing Exercises
+** Integration & Random Numbers
+*** Monte-Carlo Integration
+*** Numerical Integration with GSL or scipy
+** ODEs
+*** Driven Pendulum
+*** Double Pendulum
+** Diffraction by the FFT
+** Helmholtz Coils and the Biot-Savart law
+* Computing Projects (Optional)
+** Optics with imperfect mirrors
+** Localisation in a linear chain
+** The Trojan asteroids
+** The Ising Model of a Ferromagnet
+** Tidal Tails of Interacting Galaxies
+
+=== Fourth year ===
+
+No computational course, but Part III project may be wholly or partly computational.
