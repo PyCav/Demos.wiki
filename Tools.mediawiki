@@ -1,0 +1,41 @@
+
+=== Python distributions ===
+
+A list of [https://wiki.python.org/moin/PythonDistributions python distributions]
+
+Some useful distributions:
+
+* [https://www.continuum.io Anaconda]
+* [https://www.enthought.com/products/canopy/ Canopy]
+
+=== Getting started with Python ===
+
+* [https://hourofpython.com Hour of Python]
+
+=== Notebooks ===
+
+* [http://jupyter.org Jupyter]. See also [https://jupyterhub.readthedocs.io/en/latest/ JupyterHub], a server for Jupyter notebooks.
+* [http://nbgrader.readthedocs.io/en/stable/index.html nbgrader] for automated grading of notebooks.
+
+=== IDE's ===
+
+* Spyder
+* [https://www.jetbrains.com/pycharm/ PyCharm]
+
+=== Externally hosted tools ===
+
+* [http://nbviewer.jupyter.org nbviewer] Jupiter Notebook Viewer renders notebooks stored elsewhere. We can run this on a local server, see the [https://github.com/jupyter/nbviewer GitHub repository]
+* [[trinket.io]]
+* [https://anvil.works Anvil] - web app design
+* [[plotly]]
+* [https://github.com/ialbert/biostar-central Biostar]. Stack Exchange clone.
+
+=== Useful libraries ===
+
+* [http://pandas.pydata.org pandas]
+* [[VPython]]
+* [[Cython]]
+* [http://docs.sympy.org/dev/modules/physics/index.html SymPy Physics module]
+* [http://www.pydy.org/blog/2016/0-3-1-release-announcement.html PyDy for dynamics]
+* [http://bokeh.pydata.org/en/latest/docs/gallery.html Bokeh]
+* [http://dan.iel.fm/emcee/current/user/line/ emcee might be worth a look]
