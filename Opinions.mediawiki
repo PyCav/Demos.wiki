@@ -1,0 +1,5 @@
+
+=== Comparisons, opinions, etc. ===
+
+* [http://pbpython.com/visualization-tools-1.html Overview of visualization tools]
+* [http://lorenabarba.com/blog/computational-thinking-i-do-not-think-it-means-what-you-think-it-means/ Lorena Barba on computational thinking]
