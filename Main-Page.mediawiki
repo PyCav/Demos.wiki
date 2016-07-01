@@ -1,0 +1,26 @@
+=== PyCav: Unifying Undergraduate Computation at the Cavendish ===
+
+The goal of PyCav is to unify computing in the Cambridge undergraduate Physics course under a single framework based on the [https://www.python.org Python] programming language.
+
+PyCav consists of four streams:
+
+* [[Investigations]] related to some of our major Physics lecture courses, allowing students to explore and visualize complex physical phenomena beyond the analytic examples given in lectures. 
+* [[Dynamic web pages]] to host these problems, and provide solutions or hints for student self-evaluation.
+* [[Demonstrations]] for use in lectures.
+* Tools for [[Data]] gathering, analysis, and plotting for use in the practical classes.
+
+There's also the important matter of choosing the right [[tools]]. [[Opinions]] contains a collection of links to discussions of various tools. Here's the [[current situation]] in Cambridge Physics, and a possible [[new curriculum]]. Head to [[Examples]] to see the kind of thing we are after. [[First steps]] contains some ideas to get us up and running.
+
+The PyCav team are Aidan Crilly, Sam Garrett,  Taketomo Isazawa, Jordan Osborn and Niall McConville.
+
+PyCav is run by [http://www.tcm.phy.cam.ac.uk/profiles/al200/ Austen Lamacraft] and [http://www.mrao.cam.ac.uk/~jsr/ John Richer], with financial support from the [http://www.teachingsupport.cam.ac.uk/teaching-and-learning-innovation-fund teaching and learning innovation fund].
+
+===Cambridge documentation===
+
+* [http://www.cam.ac.uk/cs/managedwiki/ Managed Wiki Service] 
+===MediaWiki documentation===
+
+MediaWiki is the software which runs {{SITENAME}}
+
+* The full MediaWiki [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] 
+* There is also the [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]
