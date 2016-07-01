@@ -1,0 +1,21 @@
+=== Python usage in other universities ===
+
+* [https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks IPython notebooks on GitHub]
+* [https://github.com/davidbowler/PHAS3226 Dave Bowler's IPython notebooks]
+* [https://wiki.python.org/moin/SchoolsUsingPython Schools using Python]
+* [https://per.gatech.edu/wiki/doku.php?id=projects:hscomp:physutil physutil from GA tech]
+
+=== Literature ===
+
+* [http://journals.aps.org/prper/abstract/10.1103/PhysRevSTPER.8.020106 Implementing and assessing computational modeling in introductory mechanics]
+* [http://scitation.aip.org/content/aapt/journal/ajp/82/3/10.1119/1.4837437 A model for incorporating computation without changing the course: An example from middle-division classical mechanics]
+
+=== Demonstrations ===
+
+* [http://phet.colorado.edu PhET] from UC Boulder
+* [http://galileoandeinstein.physics.virginia.edu/more_stuff/Applets/home.html Michael Fowler's applets]
+
+=== Data ===
+
+* [https://losc.ligo.org/s/events/GW150914/GW150914_tutorial.html LIGO signal processing]
+* Examples from [http://scipython.com Learning Scientific Programming with Python]
