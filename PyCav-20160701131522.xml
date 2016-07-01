@@ -1,0 +1,434 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.8/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.8/ http://www.mediawiki.org/xml/export-0.8.xsd" version="0.8" xml:lang="en">
+  <siteinfo>
+    <sitename>PyCav</sitename>
+    <base>https://wiki.cam.ac.uk/pycav/Main_Page</base>
+    <generator>MediaWiki 1.21.1</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Media</namespace>
+      <namespace key="-1" case="first-letter">Special</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Talk</namespace>
+      <namespace key="2" case="first-letter">User</namespace>
+      <namespace key="3" case="first-letter">User talk</namespace>
+      <namespace key="4" case="first-letter">PyCav</namespace>
+      <namespace key="5" case="first-letter">PyCav talk</namespace>
+      <namespace key="6" case="first-letter">File</namespace>
+      <namespace key="7" case="first-letter">File talk</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">MediaWiki talk</namespace>
+      <namespace key="10" case="first-letter">Template</namespace>
+      <namespace key="11" case="first-letter">Template talk</namespace>
+      <namespace key="12" case="first-letter">Help</namespace>
+      <namespace key="13" case="first-letter">Help talk</namespace>
+      <namespace key="14" case="first-letter">Category</namespace>
+      <namespace key="15" case="first-letter">Category talk</namespace>
+    </namespaces>
+  </siteinfo>
+  <page>
+    <title>Current situation</title>
+    <ns>0</ns>
+    <id>12</id>
+    <revision>
+      <id>136</id>
+      <parentid>135</parentid>
+      <timestamp>2016-06-28T13:47:17Z</timestamp>
+      <contributor>
+        <username>nm523</username>
+        <id>5</id>
+      </contributor>
+      <comment>/* First year */</comment>
+      <text xml:space="preserve" bytes="1033">A quick review of the current computational curriculum for a typical Cambridge Physics undergraduate.
+
+=== First year ===
+* NST IA Mathematics A/B: Scientific Computing in MATLAB
+
+=== Second year ===
+
+* Physics A: Experimental methods course. A few examples sheet questions involving plotting and data analysis.
+* Physics B: Introduction to Computational Physics. C++. Opened with two lectures and subsequent practical classes in MCS.
+
+=== Third year ===
+* Compulsory Scientific/Physical Computing Exercises
+** Integration &amp; Random Numbers
+*** Monte-Carlo Integration
+*** Numerical Integration with GSL or scipy
+** ODEs
+*** Driven Pendulum
+*** Double Pendulum
+** Diffraction by the FFT
+** Helmholtz Coils and the Biot-Savart law
+* Computing Projects (Optional)
+** Optics with imperfect mirrors
+** Localisation in a linear chain
+** The Trojan asteroids
+** The Ising Model of a Ferromagnet
+** Tidal Tails of Interacting Galaxies
+
+=== Fourth year ===
+
+No computational course, but Part III project may be wholly or partly computational.</text>
+      <sha1>o90s3yehudvblbj7akkbasd98uonihb</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Demonstrations</title>
+    <ns>0</ns>
+    <id>5</id>
+    <revision>
+      <id>137</id>
+      <parentid>123</parentid>
+      <timestamp>2016-06-28T20:14:22Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>/* Dynamics */</comment>
+      <text xml:space="preserve" bytes="1152">
+Here's a list of demonstrations, grouped by lecture course. For demos, need sliders and other bells and whistles.
+
+
+
+=== Quantum Mechanics ===
+
+* Bound states via the shooting method
+
+=== Electromagnetism ===
+
+*Visualising electric and magnetic fields in 3D
+
+=== Dynamics ===
+
+* Falling slinky
+* Darwin drift
+* Stokes drift
+* Van der Pol oscillator and limit cycles
+
+=== Condensed Matter Physics ===
+
+*Crystal structures
+
+=== Thermal and Statistical ===
+
+* Maxwell Boltzmann distribution
+* Einstein solid
+* Ising model
+
+=== TP1 ===
+
+* Regular and chaotic dynamics
+* Visualising phase space
+* Scale invariance of Brownian motion
+
+=== TP2 ===
+
+* Dynamics on the Bloch sphere
+* Condensation of Bose gas
+* Visualising spinors on the Celestial sphere
+* Thomas precession
+* Rabi driving beyond RWA
+* Landau-Zener-Majorana-Stueckelberg interferometry (multiple crossings)
+* Mathematica sliders to illustrate the scattering solutions and length
+* Two-site Bose-Hubbard model and the superfluid-Mott insulator transition
+
+=== Theories of Quantum Matter ===
+
+* Monte Carlo simulation of Laughlin wavefunctions.
+* Spin waves in ferromagnets and antiferromagnets.</text>
+      <sha1>an72v1g2rgvgchg42y71ohbxp94djof</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Dynamic web pages</title>
+    <ns>0</ns>
+    <id>11</id>
+    <revision>
+      <id>72</id>
+      <parentid>69</parentid>
+      <timestamp>2016-03-11T10:55:23Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <text xml:space="preserve" bytes="113">
+[http://nbviewer.jupyter.org nbviewer] seems the ideal tool. Perhaps in time we should migrate these pages over?</text>
+      <sha1>a2ir8mkmd4q2qahlhsfbtetoft63kmc</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Examples</title>
+    <ns>0</ns>
+    <id>10</id>
+    <revision>
+      <id>131</id>
+      <parentid>130</parentid>
+      <timestamp>2016-06-20T12:39:07Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>/* Python usage in other universities */</comment>
+      <text xml:space="preserve" bytes="1132">=== Python usage in other universities ===
+
+* [https://github.com/ipython/ipython/wiki/A-gallery-of-interesting-IPython-Notebooks IPython notebooks on GitHub]
+* [https://github.com/davidbowler/PHAS3226 Dave Bowler's IPython notebooks]
+* [https://wiki.python.org/moin/SchoolsUsingPython Schools using Python]
+* [https://per.gatech.edu/wiki/doku.php?id=projects:hscomp:physutil physutil from GA tech]
+
+=== Literature ===
+
+* [http://journals.aps.org/prper/abstract/10.1103/PhysRevSTPER.8.020106 Implementing and assessing computational modeling in introductory mechanics]
+* [http://scitation.aip.org/content/aapt/journal/ajp/82/3/10.1119/1.4837437 A model for incorporating computation without changing the course: An example from middle-division classical mechanics]
+
+=== Demonstrations ===
+
+* [http://phet.colorado.edu PhET] from UC Boulder
+* [http://galileoandeinstein.physics.virginia.edu/more_stuff/Applets/home.html Michael Fowler's applets]
+
+=== Data ===
+
+* [https://losc.ligo.org/s/events/GW150914/GW150914_tutorial.html LIGO signal processing]
+* Examples from [http://scipython.com Learning Scientific Programming with Python]</text>
+      <sha1>4houze1on5i44ynd8tl6jg6s642mmdi</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>First steps</title>
+    <ns>0</ns>
+    <id>14</id>
+    <revision>
+      <id>132</id>
+      <parentid>127</parentid>
+      <timestamp>2016-06-20T19:59:06Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <text xml:space="preserve" bytes="597">
+Here is one way we could go about creating a general framework in which to work
+
+* Set up GitHub accounts. Jupyter notebooks [http://blog.jupyter.org/2015/05/07/rendering-notebooks-on-github/ render on GitHub!]
+* Set up a [https://jupyterhub.readthedocs.io/en/latest/ JupyterHub] server on the MCS Linux server
+* Set up [http://nbviewer.jupyter.org nbviewer] to render notebooks for casual browsing
+* Decide on a basic set-up for demos incl. sliders and the like
+* Gather existing demos from lecturers for pythonification.
+* Try out [http://nbgrader.readthedocs.io/en/stable/index.html nbgrader]?</text>
+      <sha1>aal2hbh7j4h2r9ornud4ebtc1qxbs0w</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Investigations</title>
+    <ns>0</ns>
+    <id>7</id>
+    <revision>
+      <id>119</id>
+      <parentid>118</parentid>
+      <timestamp>2016-05-31T13:38:38Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>/* Waves and Oscillations */</comment>
+      <text xml:space="preserve" bytes="1078">Here are some suggested investigations, organised by course
+
+=== Dynamics ===
+
+* Buckling beams outside of the nonlinear regime. See [http://link.springer.com/article/10.1007/BF02429861]
+
+=== Waves and Oscillations ===
+
+* Nonlinear oscillations of a pendulum
+* Ripples from a central source with gravity and capillary wave dispersion (minimal group velocity gives caustic)
+* Kelvin wedge
+* Rainbows
+* Swimming pool caustics
+* Multiple scattering from Foldy--Lax
+
+=== Theories of Quantum Matter ===
+
+* Solution of the Bethe equations for the Lieb--Liniger model
+* Numerical renormalization group calculations in the Kondo problem
+
+=== Advanced Quantum Physics ===
+
+* Self consistent field approach for multi-electron atoms
+* The Talbot effect for dispersive waves on periodic domains
+ 
+=== TP2 ===
+
+* Aharonov--Bohm scattering, and scattering of water waves on a vortex
+* Kicked rotor
+* Transfer matrix for 1D scattering and applications to band structure, disorder, etc.
+* Hofstadter problem
+* High orders of perturbation theory
+* Violations of adiabaticity. Particle production</text>
+      <sha1>axxfn6gxjiu6o298f0r1fowojyh2fvo</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Main Page</title>
+    <ns>0</ns>
+    <id>1</id>
+    <revision>
+      <id>124</id>
+      <parentid>114</parentid>
+      <timestamp>2016-06-08T10:49:11Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>/* PyCav: Unifying Undergraduate Computation at the Cavendish */</comment>
+      <text xml:space="preserve" bytes="1787">=== PyCav: Unifying Undergraduate Computation at the Cavendish ===
+
+The goal of PyCav is to unify computing in the Cambridge undergraduate Physics course under a single framework based on the [https://www.python.org Python] programming language.
+
+PyCav consists of four streams:
+
+* [[Investigations]] related to some of our major Physics lecture courses, allowing students to explore and visualize complex physical phenomena beyond the analytic examples given in lectures. 
+* [[Dynamic web pages]] to host these problems, and provide solutions or hints for student self-evaluation.
+* [[Demonstrations]] for use in lectures.
+* Tools for [[Data]] gathering, analysis, and plotting for use in the practical classes.
+
+There's also the important matter of choosing the right [[tools]]. [[Opinions]] contains a collection of links to discussions of various tools. Here's the [[current situation]] in Cambridge Physics, and a possible [[new curriculum]]. Head to [[Examples]] to see the kind of thing we are after. [[First steps]] contains some ideas to get us up and running.
+
+The PyCav team are Aidan Crilly, Sam Garrett,  Taketomo Isazawa, Jordan Osborn and Niall McConville.
+
+PyCav is run by [http://www.tcm.phy.cam.ac.uk/profiles/al200/ Austen Lamacraft] and [http://www.mrao.cam.ac.uk/~jsr/ John Richer], with financial support from the [http://www.teachingsupport.cam.ac.uk/teaching-and-learning-innovation-fund teaching and learning innovation fund].
+
+===Cambridge documentation===
+
+* [http://www.cam.ac.uk/cs/managedwiki/ Managed Wiki Service] 
+===MediaWiki documentation===
+
+MediaWiki is the software which runs {{SITENAME}}
+
+* The full MediaWiki [http://meta.wikimedia.org/wiki/Help:Contents User's Guide] 
+* There is also the [http://www.mediawiki.org/wiki/Manual:FAQ MediaWiki FAQ]</text>
+      <sha1>dplszfzt7hxbo6prm61vy48e5vjzb6i</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>New curriculum</title>
+    <ns>0</ns>
+    <id>13</id>
+    <revision>
+      <id>98</id>
+      <timestamp>2016-04-01T15:19:20Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>Created page with &quot;Here's how the computational curriculum may look after the overhaul is completed  === First year ===  === Second year ===  Data course replacing Experimental methods  === Thir...&quot;</comment>
+      <text xml:space="preserve" bytes="206">Here's how the computational curriculum may look after the overhaul is completed
+
+=== First year ===
+
+=== Second year ===
+
+Data course replacing Experimental methods
+
+=== Third year ===
+
+=== Fourth year ===</text>
+      <sha1>nca7qph848o2o29370jqx5fgxei2nr4</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Opinions</title>
+    <ns>0</ns>
+    <id>9</id>
+    <revision>
+      <id>67</id>
+      <parentid>64</parentid>
+      <timestamp>2016-03-11T10:47:55Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>/* Comparisons, opinions, etc. */</comment>
+      <text xml:space="preserve" bytes="263">
+=== Comparisons, opinions, etc. ===
+
+* [http://pbpython.com/visualization-tools-1.html Overview of visualization tools]
+* [http://lorenabarba.com/blog/computational-thinking-i-do-not-think-it-means-what-you-think-it-means/ Lorena Barba on computational thinking]</text>
+      <sha1>2agjd8o3h865j3xmtndd4elok4km8k7</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+  <page>
+    <title>Tools</title>
+    <ns>0</ns>
+    <id>6</id>
+    <revision>
+      <id>128</id>
+      <parentid>117</parentid>
+      <timestamp>2016-06-16T10:58:16Z</timestamp>
+      <contributor>
+        <username>al200</username>
+        <id>1</id>
+      </contributor>
+      <comment>/* Externally hosted tools */</comment>
+      <text xml:space="preserve" bytes="1418">
+=== Python distributions ===
+
+A list of [https://wiki.python.org/moin/PythonDistributions python distributions]
+
+Some useful distributions:
+
+* [https://www.continuum.io Anaconda]
+* [https://www.enthought.com/products/canopy/ Canopy]
+
+=== Getting started with Python ===
+
+* [https://hourofpython.com Hour of Python]
+
+=== Notebooks ===
+
+* [http://jupyter.org Jupyter]. See also [https://jupyterhub.readthedocs.io/en/latest/ JupyterHub], a server for Jupyter notebooks.
+* [http://nbgrader.readthedocs.io/en/stable/index.html nbgrader] for automated grading of notebooks.
+
+=== IDE's ===
+
+* Spyder
+* [https://www.jetbrains.com/pycharm/ PyCharm]
+
+=== Externally hosted tools ===
+
+* [http://nbviewer.jupyter.org nbviewer] Jupiter Notebook Viewer renders notebooks stored elsewhere. We can run this on a local server, see the [https://github.com/jupyter/nbviewer GitHub repository]
+* [[trinket.io]]
+* [https://anvil.works Anvil] - web app design
+* [[plotly]]
+* [https://github.com/ialbert/biostar-central Biostar]. Stack Exchange clone.
+
+=== Useful libraries ===
+
+* [http://pandas.pydata.org pandas]
+* [[VPython]]
+* [[Cython]]
+* [http://docs.sympy.org/dev/modules/physics/index.html SymPy Physics module]
+* [http://www.pydy.org/blog/2016/0-3-1-release-announcement.html PyDy for dynamics]
+* [http://bokeh.pydata.org/en/latest/docs/gallery.html Bokeh]
+* [http://dan.iel.fm/emcee/current/user/line/ emcee might be worth a look]</text>
+      <sha1>4y7rhm399jlvagftde7pn4d587r3h52</sha1>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+    </revision>
+  </page>
+</mediawiki>
