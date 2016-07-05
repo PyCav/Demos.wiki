@@ -17,6 +17,7 @@ Here are some suggested investigations, organised by course
 
 * Solution of the Bethe equations for the Lieb--Liniger model
 * Numerical renormalization group calculations in the Kondo problem
+* Vortex lattices from imaginary time GPE (see Ryan Barnett work)
 
 === Advanced Quantum Physics ===
 
