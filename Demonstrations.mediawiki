@@ -6,10 +6,11 @@ Here's a list of demonstrations, grouped by lecture course. For demos, need slid
 === Quantum Mechanics ===
 
 * Bound states via the shooting method
+* Time evolution using the split step method, of varying degrees of complexity
 
 === Electromagnetism ===
 
-*Visualising electric and magnetic fields in 3D
+* Visualising electric and magnetic fields in 3Da
 
 === Dynamics ===
 
