@@ -1,9 +1,0 @@
-
-Here is one way we could go about creating a general framework in which to work
-
-* Set up GitHub accounts. Jupyter notebooks [http://blog.jupyter.org/2015/05/07/rendering-notebooks-on-github/ render on GitHub!]
-* Set up a [https://jupyterhub.readthedocs.io/en/latest/ JupyterHub] server on the MCS Linux server
-* Set up [http://nbviewer.jupyter.org nbviewer] to render notebooks for casual browsing
-* Decide on a basic set-up for demos incl. sliders and the like
-* Gather existing demos from lecturers for pythonification.
-* Try out [http://nbgrader.readthedocs.io/en/stable/index.html nbgrader]?
