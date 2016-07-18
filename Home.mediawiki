@@ -4,10 +4,11 @@
 
 * Bound states via the shooting method
 * Time evolution using the split step method, of varying degrees of complexity
+* Nonlinear Schrödinger equation for BEC
 
 === Electromagnetism ===
 
-* Visualising electric and magnetic fields in 3Da
+* Visualising electric and magnetic fields in 3D
 
 === Dynamics ===
 
