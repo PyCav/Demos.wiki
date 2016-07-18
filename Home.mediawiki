@@ -1,8 +1,3 @@
-=== Demos by topic ===
-
-
-Here's a list of demonstrations, grouped by lecture course. For demos, need sliders and other bells and whistles.
-
 
 
 === Quantum Mechanics ===
@@ -23,13 +18,14 @@ Here's a list of demonstrations, grouped by lecture course. For demos, need slid
 
 === Condensed Matter Physics ===
 
-*Crystal structures
+* Crystal structures
 
 === Thermal and Statistical ===
 
 * Maxwell Boltzmann distribution
 * Einstein solid
 * Ising model
+* Fermi--Pasta--Ulam--Tsingou systems and approach to equilibrium
 
 === TP1 ===
 
