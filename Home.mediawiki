@@ -16,6 +16,7 @@
 * Darwin drift
 * Stokes drift
 * Van der Pol oscillator and limit cycles
+* Poincaré section
 
 === Condensed Matter Physics ===
 
