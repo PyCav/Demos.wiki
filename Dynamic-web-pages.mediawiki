@@ -1,2 +1,0 @@
-
-[http://nbviewer.jupyter.org nbviewer] seems the ideal tool. Perhaps in time we should migrate these pages over?
